@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Calculator</title>
+        <link rel="stylesheet" href="calc.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Momo+Trust+Display&family=Stack+Sans+Text:wght@200..700&display=swap" rel="stylesheet">
+    </head>
+    <body>
+        <div class="calcbody">
+            <h1>Calculator</h1>
+            <div id="expr">&#xfeff;</div>
+            <div class="text" id="numeral"></div>
+
+            <table>
+                <tr>
+                    <td><button class="button" id="clr" onclick="cls()">C</button></td>
+                    <td><button class="button" id="7" onclick="numeralClick('7')">7</button></td>
+                    <td><button class="button" id="8" onclick="numeralClick('8')">8</button></td>
+                    <td><button class="button" id="9" onclick="numeralClick('9')">9</button></td>
+                    <td><button class="button" id="*" onclick="opClick('*')">x</button></td>
+                </tr>
+                <tr>
+                    <td><button class="button" id="-" onclick="opClick('-')">—</button></td>
+                    <td><button class="button" id="4" onclick="numeralClick('4')">4</button></td>
+                    <td><button class="button" id="5" onclick="numeralClick('5')">5</button></td>
+                    <td><button class="button" id="6" onclick="numeralClick('6')">6</button></td>
+                    <td><button class="button" id="/" onclick="opClick('/')">÷</button></td>
+                </tr>
+                <tr>
+                    <td><button class="button" id="backsp" onclick="backspace()">&larr;</button></td>
+                    <td><button class="button" id="1" onclick="numeralClick('1')">1</button></td>
+                    <td><button class="button" id="2" onclick="numeralClick('2')">2</button></td>
+                    <td><button class="button" id="3" onclick="numeralClick('3')">3</button></td>
+                    <td rowspan="2"><button class="button" id="plus" onclick="opClick('+')">+</button></td>
+                </tr>
+                <tr>
+                    <td><button class="button" id="0" onclick="numeralClick('0')">0</button></td>
+                    <td><button class="button" id="00" onclick="numeralClick('00')">00</button></td>
+                    <td><button class="button" id="." onclick="numeralClick('.')">.</button></td>
+                    <td><button class="button" id="calc" onclick="calc()">=</button></td>
+                </tr>
+            </table>
+
+            <script type="text/javascript" src="calc.js">
+            </script>
+        </div>
+    </body>
+</html>
